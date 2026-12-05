@@ -1,0 +1,28 @@
+<CodeBlock language="gitignore" editable>
+# Python cache
+__pyhcache__/
+*.pyc
+
+Virtual environments
+venv/
+.venv/
+
+Jupyter checkpoints
+.ipynb_checkpoints/
+
+Data files
+data/raw/*
+data/processed/*
+data/rejected/*
+
+Excel and CSV files
+*.xlsx
+*.csv
+
+Environment variables
+.env
+
+Operating system files
+.DS_Store
+Thumbs.db
+</CodeBlock>
