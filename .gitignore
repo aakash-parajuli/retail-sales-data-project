@@ -1,7 +1,7 @@
 <CodeBlock language="gitignore" editable>
 # Python cache
-__pyhcache__/
-*.pyc
+__pycache__/
+*.py[cod]
 
 Virtual environments
 venv/
@@ -21,8 +21,22 @@ Excel and CSV files
 
 Environment variables
 .env
+.env.*
 
 Operating system files
 .DS_Store
 Thumbs.db
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Microsoft Office temporary files
+~$*.docx
+~$*.xlsx
+
+# Word documents (if not required in this project)
+*.docx
 </CodeBlock>
